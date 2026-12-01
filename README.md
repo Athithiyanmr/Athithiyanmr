@@ -16,7 +16,6 @@
 </div>
 
 ---
-
 ## 👋 About
 
 Geospatial data scientist at **Auroville Consulting** with 4+ years turning Sentinel-1/2 and Landsat imagery into land-use, climate and energy decisions that government bodies act on. My work covers deep learning classification (U-Net/CNN), multi-criteria spatial modelling, field ground truthing and policy recommendations.
