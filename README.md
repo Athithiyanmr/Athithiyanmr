@@ -8,7 +8,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-1a2420?style=for-the-badge&logo=githubpages&logoColor=white)](https://athithiyanmr.github.io/Athithiyanmr/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/athithiyan-m-r-/)
 [![CV](https://img.shields.io/badge/Download%20CV-2e7d32?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Athithiyanmr/Athithiyanmr/blob/main/Athithiyan_CV.pdf)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-PERSONAL-EMAIL)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:athithiyan987@gmail.com)
 
 ![Location](https://img.shields.io/badge/Chennai%2C%20India-IST%20(UTC%2B5%3A30)-555?style=flat-square&logo=googlemaps&logoColor=white)
 ![Status](https://img.shields.io/badge/Open%20to-Remote%20GeoAI%20%26%20Climate--Tech%20roles-2e7d32?style=flat-square)
@@ -41,6 +41,8 @@ Trained as a chemical engineer (B.Tech) and in petroleum refining (M.Tech, Anna 
 ---
 
 ## 🚀 Featured work
+
+🗺️ [Explore these projects on an interactive map](https://athithiyanmr.github.io/Athithiyanmr/#map-section)
 
 | | Project | What I did |
 |:---:|---|---|
